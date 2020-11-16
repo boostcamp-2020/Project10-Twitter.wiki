@@ -42,4 +42,4 @@
     - 한명씩 5분씩 발표할 내용 공부해오기 
 
 ## 기획서 작성
-[기획서][https://docs.google.com/presentation/d/1Z-6bAUYS0ykckSjUamXW_-raecI_ycFpNTOuYgbkYC4/edit#slide=id.p]
+[기획서](https://docs.google.com/presentation/d/1Z-6bAUYS0ykckSjUamXW_-raecI_ycFpNTOuYgbkYC4/edit#slide=id.p)
