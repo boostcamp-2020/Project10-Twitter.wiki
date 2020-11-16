@@ -3,7 +3,7 @@
 ### 팀원 소개
 |J093|J121|J134|J198|
 |-|-|-|-|
-|백지영|우승진|이기훈|주재우
+|[백지영](https://github.com/16010948)|[우승진](https://github.com/wseungjin)|[이기훈](https://github.com/shmallow1)|[주재우](https://github.com/joojaewoo)
 
 ### 기획서
 - [기획서](https://docs.google.com/presentation/d/1Z-6bAUYS0ykckSjUamXW_-raecI_ycFpNTOuYgbkYC4/edit#slide=id.gab4c4bdf1b_8_0)
