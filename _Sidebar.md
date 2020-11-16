@@ -1,0 +1,34 @@
+### Twitter Clone Service
+- [기획서](https://docs.google.com/presentation/d/1Z-6bAUYS0ykckSjUamXW_-raecI_ycFpNTOuYgbkYC4/edit#slide=id.gab4c4bdf1b_8_0)
+
+### 💻 feature list
+- [FE feature list]()
+- [BE feature list]()
+
+### 📃 문서
+- [DB 명세서 & 스키마]()
+- [API 명세서]()
+
+### ⚾ 팀 규칙
+- [그라운드 룰](https://github.com/boostcamp-2020/Project10-Twitter/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
+- [커밋 컨벤션](https://github.com/boostcamp-2020/Project10-Twitter/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [코딩 컨벤션](https://github.com/boostcamp-2020/Project10-Twitter/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+<details>
+  <summary>🍗 회의록</summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day-1-%ED%9A%8C%EC%9D%98%EB%A1%9D"> Day1 회의록</a> </li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary>🍗 회고</summary>
+  <div markdown="1">
+    <ul>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day1-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0">Day1 일일 회고</a> 
+</li>
+    </ul>
+  </div>
+</details>
+
