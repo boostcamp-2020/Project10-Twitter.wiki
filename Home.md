@@ -1,5 +1,11 @@
 
-### Twitter Clone Service
+## Twitter Clone Service
+### 팀원 소개
+|J093|J121|J134|J198|
+|-|-|-|-|
+|백지영|우승진|이기훈|주재우
+
+### 기획서
 - [기획서](https://docs.google.com/presentation/d/1Z-6bAUYS0ykckSjUamXW_-raecI_ycFpNTOuYgbkYC4/edit#slide=id.gab4c4bdf1b_8_0)
 
 ### 💻 feature list
