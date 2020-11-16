@@ -1,4 +1,4 @@
-### Twitter Clone Service
+### 🕊 Twitter Clone Service
 - [기획서](https://docs.google.com/presentation/d/1Z-6bAUYS0ykckSjUamXW_-raecI_ycFpNTOuYgbkYC4/edit#slide=id.gab4c4bdf1b_8_0)
 
 ### 💻 feature list
@@ -31,4 +31,3 @@
     </ul>
   </div>
 </details>
-
