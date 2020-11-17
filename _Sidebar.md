@@ -34,7 +34,7 @@
 </details>
 
 <details>
-  <summary> 📅 일일 회고 </summary>
+  <summary> 📋 일일 회고 </summary>
   <div markdown="1">
     <ul>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day1-일일-회고">Day1 일일 회고</a> 
