@@ -27,7 +27,7 @@
   <summary> 📅 데일리 스크럼 </summary>
   <div markdown="1">
     <ul>
-<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day-2-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day2 스크럼</a> 
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day2 스크럼</a> 
 </li>
     </ul>
   </div>
