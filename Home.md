@@ -33,7 +33,7 @@
   <summary>🍗 일일 회고</summary>
   <div markdown="1">
     <ul>
-<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day1-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0">Day1 일일 회고</a> 
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day1-%EC%9D%BC%EC%9D%BC-일일-회고">Day1 일일 회고</a> 
 </li>
     </ul>
   </div>
