@@ -25,6 +25,8 @@
   <div markdown="1">
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day-1-%ED%9A%8C%EC%9D%98%EB%A1%9D"> Day1 회의록</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day2-%ED%9A%8C%EC%9D%98%EB%A1%9D"> Day2 회의록</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day3-회의록"> Day3 회의록</a> </li>
     </ul>
   </div>
 </details>
@@ -34,8 +36,8 @@
   <summary> 📅 데일리 스크럼 </summary>
   <div markdown="1">
     <ul>
-<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day2 스크럼</a> 
-<a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day3-스크럼">Day3 스크럼</a> 
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC">Day2 스크럼</a> </li>
+<li><a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day3-스크럼">Day3 스크럼</a> 
 </li>
     </ul>
   </div>
