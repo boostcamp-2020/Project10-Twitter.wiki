@@ -13,7 +13,7 @@
 - [BE feature list]()
 
 ### 📃 문서
-- [DB 명세서 & 스키마]()
+- [DB 명세서 & 스키마](https://github.com/boostcamp-2020/Project10-Twitter/wiki/DB-%EB%AA%85%EC%84%B8%EC%84%9C-&-%EC%8A%A4%ED%82%A4%EB%A7%88)
 - [API 명세서]()
 
 ### ⚾ 팀 규칙
