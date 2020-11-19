@@ -2,7 +2,7 @@
 
 ### 🕊 Twitter Clone Service
 - [기획서](https://docs.google.com/presentation/d/1Z-6bAUYS0ykckSjUamXW_-raecI_ycFpNTOuYgbkYC4/edit#slide=id.gab4c4bdf1b_8_0)
-- [주차별 계획] ()
+- [주차별 계획](https://github.com/boostcamp-2020/Project10-Twitter/wiki/%EC%A3%BC%EC%B0%A8%EB%B3%84-%EA%B3%84%ED%9A%8D)
 ### 💻 backlog
 - [FE backlog](https://docs.google.com/spreadsheets/d/1jSSyyLospR7FUJlVK8pi8LBlfyueRmd7l_AujQtkWI0/edit#gid=302595969)
 - [BE backlog](https://docs.google.com/spreadsheets/d/1jSSyyLospR7FUJlVK8pi8LBlfyueRmd7l_AujQtkWI0/edit#gid=0)
