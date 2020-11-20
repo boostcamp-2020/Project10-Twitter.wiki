@@ -58,3 +58,13 @@
     </ul>
   </div>
 </details>
+
+<details>
+  <summary> 📋 마무리 회고 </summary>
+  <div markdown="1">
+    <ul>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Week1-마무리-회고">Week1 마무리 회고</a> 
+</li>
+    </ul>
+  </div>
+</details>
