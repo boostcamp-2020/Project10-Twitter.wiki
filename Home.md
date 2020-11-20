@@ -1,13 +1,15 @@
 
-## 🕊 Twitter Clone Service
-### 팀원 소개
+## Twitter Clone Service
+<img src="https://i.imgur.com/g9ASYmB.png"  width="200" height="200" alt="트위터 로고"/>
+
+### 🌸 팀원 소개
 |J093|J121|J134|J198|
 |-|-|-|-|
 |[백지영](https://github.com/16010948)|[우승진](https://github.com/wseungjin)|[이기훈](https://github.com/shmallow1)|[주재우](https://github.com/joojaewoo)
 
-### 기획서
+### 🕊 기획서
 - [기획서](https://docs.google.com/presentation/d/1Z-6bAUYS0ykckSjUamXW_-raecI_ycFpNTOuYgbkYC4/edit#slide=id.gab4c4bdf1b_8_0)
-### 주차별 계획
+### 🚌 주차별 계획
 - [주차별 계획](https://github.com/boostcamp-2020/Project10-Twitter/wiki/%EC%A3%BC%EC%B0%A8%EB%B3%84-%EA%B3%84%ED%9A%8D)
 ### 💻 backlog
 - [FE backlog](https://docs.google.com/spreadsheets/d/1jSSyyLospR7FUJlVK8pi8LBlfyueRmd7l_AujQtkWI0/edit#gid=302595969)
