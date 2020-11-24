@@ -13,8 +13,8 @@
   - 로그인 페이지 컴포넌트 구현
   - 컴포넌트 조립하여 로그인 페이지 구현
 - BE
-  - Mongo DB 팔로우 트윗 조회
-  - graphql로 데이터 가져오기
+  - Mongo DB, graphql로 팔로우 트윗 조회
+  - Mongo DB, graphql로 user tweet 조회
 
 - 토론 내용
   - 트리구조로 되어있는 트윗의 댓글을 찾으려면 모든 트윗의 부모를 확인해야 한는가?
