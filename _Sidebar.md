@@ -37,6 +37,7 @@
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day4-스크럼">Day4 스크럼</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day5-스크럼">Day5 스크럼</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day6-스크럼">Day6 스크럼</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day7-스크럼">Day7 스크럼</a> </li>
     </ul>
   </div>
 </details>
