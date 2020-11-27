@@ -63,6 +63,8 @@
     <ul>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Week1-마무리-회고">Week1 마무리 회고</a> 
 </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Week2-마무리-회고">Week2 마무리 회고</a> 
+</li>
     </ul>
   </div>
 </details>
