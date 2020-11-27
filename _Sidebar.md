@@ -67,3 +67,13 @@
   </div>
 </details>
 
+
+<details>
+  <summary> 🎄 피어 세션 </summary>
+  <div markdown="1">
+    <ul>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Week2-피어세션(백지영,우승진)">Week2 피어세션(백지영,우승진)</a> 
+</li>
+    </ul>
+  </div>
+</details>
