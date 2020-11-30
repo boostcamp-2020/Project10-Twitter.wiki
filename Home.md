@@ -17,7 +17,7 @@
 
 ### 📃 문서
 - [DB 명세서 & 스키마](https://github.com/boostcamp-2020/Project10-Twitter/wiki/DB-%EB%AA%85%EC%84%B8%EC%84%9C-&-%EC%8A%A4%ED%82%A4%EB%A7%88)
-- [API 명세서]()
+- [API 명세서](https://documenter.getpostman.com/view/12373515/TVmJjKGb)
 
 ### ⚾ 팀 규칙
 - [그라운드 룰](https://github.com/boostcamp-2020/Project10-Twitter/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
