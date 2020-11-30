@@ -89,7 +89,7 @@
   <summary> 🤩 기술 세미나 </summary>
   <div markdown="1">
     <ul>
-<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Week2-피어세션(백지영,우승진)">Week2 피어세션(백지영,우승진)</a> 
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/GraphQL Apollo를 이용한 상태관리">GraphQL Apollo를 이용한 상태관리</a> 
 </li>
     </ul>
   </div>
