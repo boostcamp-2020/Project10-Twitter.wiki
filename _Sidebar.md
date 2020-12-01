@@ -100,6 +100,8 @@
   <summary> 😵 트러플 슈팅 기록 </summary>
   <div markdown="1">
     <ul>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day11-트러블-슈팅">Day11 트러블 슈팅</a> 
+</li>
     </ul>
   </div>
 </details>
