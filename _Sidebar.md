@@ -92,7 +92,7 @@
   <div markdown="1">
     <ul>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/GraphQL---Apollo%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C--%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC">GraphQL Apollo를 이용한 상태관리</a> 
-<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/swr">swr</a> 
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/swr과 apollo client 비교">swr과 apollo client 비교</a> 
 </li>
     </ul>
   </div>
