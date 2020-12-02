@@ -33,7 +33,7 @@ key: 0
 - createWriteStream을 사용하여 파일을 생성해주고 finish이벤트가 발생하면 resolve 해준다.
 - pipe와 개념과 stream에 대해서는 정확히 이해하지 못했다
 
-```
+`````js
 const stream = createReadStream();
   const newFilename = new Date().getTime().toString() + filename;
 
@@ -43,4 +43,4 @@ const stream = createReadStream();
       .on('error', reject)
       .on('finish', resolve);
   });
-```
+`````
