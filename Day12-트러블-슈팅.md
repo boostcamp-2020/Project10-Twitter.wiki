@@ -101,6 +101,7 @@ const stream = createReadStream();
 
 ### position 속성으로 Box 컴포넌트 정렬하기
 
+### 1차 수정
 ![image](https://user-images.githubusercontent.com/37282087/100948493-516f4c80-354b-11eb-8904-c0e227c9d247.png)
 userDetailComponent를 위와 같은 영역으로 나눠서 이미지 정렬
 - DetailContainer
@@ -112,6 +113,9 @@ userDetailComponent를 위와 같은 영역으로 나눠서 이미지 정렬
   - ```align-items: flex-end; justify-content: space-between;``` 속성을 설정하여 button과 img 위치 설정
 
 ### tab menu와 겹치는 현상 발생
+
+### 2차 수정
+ 
 - TopContainer
   - ```position: relative;``` 속성 설정
   - button
