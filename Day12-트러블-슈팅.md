@@ -123,7 +123,6 @@ userDetailComponent를 위와 같은 영역으로 나눠서 이미지 정렬
 - UserImgContainer
   - ```position: absolute;``` 속성 설정하여 relative 안에서 위치를 잡음
   - ``` bottom: 0;``` 속성 설정하여 bottom 위치를 설정
-- TopContainer
   
 
 
