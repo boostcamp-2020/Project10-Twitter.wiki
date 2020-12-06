@@ -110,6 +110,8 @@
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/GraphQL---Apollo%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C--%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC">GraphQL Apollo를 이용한 상태관리</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/swr과 apollo client 비교">swr과 apollo client 비교</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/apollo-cient-%EC%9D%98-%EC%BA%90%EC%8B%9C%EC%A0%95%EC%B1%85-%EB%B0%8F-%EB%8D%B0%EC%9D%B4%ED%84%B0-fetch">apollo client</a> 
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/몽고디비와-NoSQL">몽고디비와 NoSQL</a> 
+</li>
     </ul>
   </div>
 </details>
