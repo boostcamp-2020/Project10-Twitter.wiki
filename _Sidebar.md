@@ -48,6 +48,14 @@
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day15-스크럼">Day15 스크럼</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day16-스크럼">Day16 스크럼</a> </li>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day17-스크럼">Day17 스크럼</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day18-스크럼">Day18 스크럼</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day19-스크럼">Day19 스크럼</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day20-스크럼">Day20 스크럼</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day21-스크럼">Day21 스크럼</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day22-스크럼">Day22 스크럼</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day23-스크럼">Day23 스크럼</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day24-스크럼">Day24 스크럼</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day25-스크럼">Day25 스크럼</a> </li>
     </ul>
   </div>
 </details>
