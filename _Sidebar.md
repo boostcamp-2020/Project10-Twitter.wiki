@@ -105,6 +105,8 @@
 </li>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Week4-피어세션(우승진)">Week4-피어세션(우승진)</a> 
 </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Week4-피어세션(백지영,주재우)">Week4-피어세션(백지영,주재우)</a> 
+</li>
     </ul>
   </div>
 </details>
