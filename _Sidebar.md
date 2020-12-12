@@ -138,6 +138,8 @@
 </li>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day15-트러블-슈팅">Day15 트러블 슈팅</a> 
 </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Day20-트러블-슈팅">Day20 트러블 슈팅</a> 
+</li>
     </ul>
   </div>
 </details>
