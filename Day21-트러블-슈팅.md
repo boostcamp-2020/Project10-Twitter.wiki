@@ -71,3 +71,5 @@ return {
 
 1. 위처럼 apolloClient를 선언해주고 query문을 통해 데이터를 받아온다.
 2. props로 initalState객체를 return해주면 된다 (리턴되는 initalState는 _app.tsx에서 받아오는pageProps와 변수만 맞추어 주면 된다)
+
+[참조 블로그](https://geonlee.tistory.com/222?category=371229)
