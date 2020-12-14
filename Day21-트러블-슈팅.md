@@ -73,3 +73,60 @@ return {
 2. props로 initalState객체를 return해주면 된다 (리턴되는 initalState는 _app.tsx에서 받아오는pageProps와 변수만 맞추어 주면 된다)
 
 [참조 블로그](https://geonlee.tistory.com/222?category=371229)
+
+
+
+### 리트윗 캐시 업데이트시 개수 속성들 null로 변경되어 렌더링이 이상하게 되는 현상  
+
+#### 생긴 이슈 
+
+기본적으로 아폴로 클라이 언트 캐시의 데이터는 ref 를 키로 이용해 테이블 안에  값을 저장하고 사용할때 루트 쿼리에서 ref를 찾아 사용하고 값을 업데이트한다.
+
+1. 상태를 업데이트 하면서 캐시를 수정했다
+2. 근데 캐시를 업데이트 하면서 모든 데이터가 ref형태로 테이블안에 관리가 되어 다른 캐시에도 영향을 미치게 된다. 
+3. 트윗 내부의 리트윗 id 캐시가 자동 업데이트 되면서 그 데이터가 null로 변경되는 이슈을 발견
+
+#### 생긴 원인
+
+테이블 구조때문에 그 리트윗 캐시 업데이트 하면서 원 트윗 캐시도 건들이는데 리트윗에서는 개수들을 반환하지 않아서 null로 받는 상황이 발생
+
+#### 해결 방안
+
+리트윗에도 하트 갯수 , 리트윗 개수 , 자식 갯수를 줘서 null값을 안가지게 해주자
+
+- 그러면 근데 DB를 건들여야한다.
+- 지금 DB JOIN을 리트윗 아이디로 해서 주는데 거기에 어레이 숫자를 세야한다
+
+#### 다시 생긴 이슈
+
+리트윗 id로 조인해서 리트윗을 데이터로 가지고 있는데 여기서 $size로 갯수를 구하려고 하니 리트윗이 없는 트윗이 존재해서, Null은 셀 수 없습니다라는 이슈가 발생
+
+#### 생긴 원인
+
+리트윗이 존재 하지 않을 수 있는데 join하면 리트윗 자체가 null인데 여기서 어레이가 있을리가 없고 그 어레이를 접근해서 사이즈를 구하려고 하니 계속 에러가 나는것
+
+#### 해결 방안
+
+컨디셔널 하게 어레이가 null일 경우 [] 을 넣어줘서 size를 계산
+
+```js
+'retweet.child_user_id_list': 1,
+'retweet.child_tweet_number': {
+$size: { $ifNull: ['$retweet.child_tweet_number', []] },
+},
+'retweet.retweet_user_id_list': 1,
+'retweet.retweet_user_number': {
+$size: { $ifNull: ['$retweet.retweet_user_number', []] },
+},
+'retweet.heart_user_id_list': 1,
+'retweet.heart_user_number': {
+$size: { $ifNull: ['$retweet.heart_user_number', []] },
+},
+```
+
+없으면 0 으로 리턴, 있을 시 숫자를 잘 세준다. 
+
+
+
+
+
