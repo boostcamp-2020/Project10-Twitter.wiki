@@ -24,6 +24,7 @@
   - 트윗 추가시 업데이트 되는 로직 수정
   - follow 서버사이드 랜더링 구현
   - 글 상세 페이지 로직 수정 ( 하트, 리트윗, 댓글 )
+  - 캐시 merge시 배열에 중복으로 추가되는 부분 처리
 - be
   - 알림 트윗 정보 받아오기 ( child_tweet_number, retweet_number, heart_number )
   - 리트윗 추가 삭제 로직 수정
