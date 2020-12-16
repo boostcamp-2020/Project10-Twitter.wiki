@@ -2,6 +2,9 @@
 ## Twitter Clone Service
 <img src="https://i.imgur.com/g9ASYmB.png"  width="200" height="200" alt="트위터 로고"/>
 
+### 배포 주소
+[배포 주소](http://101.101.211.61:3000/)
+
 ### 🌸 팀원 소개
 |J093|J121|J134|J198|
 |-|-|-|-|
