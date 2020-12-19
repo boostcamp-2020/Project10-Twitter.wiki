@@ -137,6 +137,8 @@
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/apollo-cient-%EC%9D%98-%EC%BA%90%EC%8B%9C%EC%A0%95%EC%B1%85-%EB%B0%8F-%EB%8D%B0%EC%9D%B4%ED%84%B0-fetch">apollo client</a> 
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/몽고디비와-NoSQL">몽고디비와 NoSQL</a> 
 </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/GraphQL-스터디">GraphQL 스터디</a> 
+</li>
     </ul>
   </div>
 </details>
