@@ -127,6 +127,8 @@
 </li>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/몽고디비와-NoSQL">몽고디비와 NoSQL</a> 
 </li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/GraphQL-스터디">GraphQL 스터디</a> 
+</li>
     </ul>
   </div>
 </details>
