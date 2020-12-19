@@ -129,7 +129,9 @@
 </li>
 <li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/GraphQL-스터디">GraphQL 스터디</a> 
 </li>
-<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Typescript%EC%8A%A4%ED%84%B0%EB%94%94">Typescript 스터디</a> 
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/Typescript-%EC%8A%A4%ED%84%B0%EB%94%94">Typescript 스터디</a> 
+</li>
+<li> <a href="https://github.com/boostcamp-2020/Project10-Twitter/wiki/MongoDB-%EC%8A%A4%ED%84%B0%EB%94%94">MongoDB 스터디</a> 
 </li>
     </ul>
   </div>
