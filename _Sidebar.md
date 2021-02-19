@@ -1,4 +1,4 @@
-### [🏠 Home](https://github.com/boostcamp-2020/Project10-Twitter/wiki)
+### [🏠 Home](https://oss.navercorp.com/travel/carrot/wiki)
 
 ### 🕊 당근마켓 클론 서비스
 - [기획서](https://oss.navercorp.com/travel/carrot/wiki/기획서)
@@ -40,5 +40,4 @@
     </ul>
   </div>
 </details>
-
 
